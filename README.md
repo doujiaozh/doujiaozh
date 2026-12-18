@@ -46,7 +46,7 @@
 
 | 系统模块 | 工作负载 | 实测数据 | 状态 |
 | :--- | :--- | :--- | :--- |
-| **Z-OS** | 内核自检 | **441 / 441** | `PASS` |
+| **Z-OS** | 内核自检 | **513 / 513** | `PASS` |
 | **GhostGPU** | 仿真峰值内存 | **110 MB** | `PASS` |
 | **PureIME** | 运行时常驻内存 | **4.26 MB** | `PASS` |
 | **MiniDB** | 重开读 10k + 2k 扫描 | **225,151 gets/s** | `PASS` |
@@ -90,3 +90,15 @@ C++17 手搓 LSM-Tree KV 引擎。跳表 memtable、WAL 恢复、L0-L3 分级压
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=doujiaozh&label=SYSTEM+SCAN&color=00FF00&style=for-the-badge" alt="Visitor Badge" />
 </div>
+
+### Extended Z-Universe
+
+| Project | Domain | Highlights |
+| --- | --- | --- |
+| Z-Lang | Compiler | Self-hosting compiler, RISC-V M extension, fixed-point SHA-256 bootstrap |
+| GhostGPU | RTL GPU | Pure Verilog, 64 concurrent MACs, 8x8 rasterization, VCD waveform |
+| gpu-portability-kit | Static analysis | CUDA assumption scanner, backend profiles, SARIF 2.1.0 |
+| win-disk-reclaim | System tool | Whitelist disk scanner, admin hints, recycle bin API |
+
+Z-OS v1.6.0 Isolation release: https://github.com/doujiaozh/Z-OS/releases/tag/v1.6.0
+
