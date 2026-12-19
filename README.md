@@ -102,3 +102,9 @@ C++17 手搓 LSM-Tree KV 引擎。跳表 memtable、WAL 恢复、L0-L3 分级压
 
 Z-OS v1.6.0 Isolation release: https://github.com/doujiaozh/Z-OS/releases/tag/v1.6.0
 
+### Video Demos
+
+- [Z-OS 64 位操作系统：513 内核测试全过](https://www.bilibili.com/video/BV1nBUYzKEkd)
+- [Z-Lang 自举编译器：固定点 SHA-256 验证](https://www.bilibili.com/video/BV1zGUzz7EVz/)
+- [GhostGPU 纯 Verilog 虚拟 GPU：64 MAC + 光栅化 + VCD](https://www.bilibili.com/video/BV1htUzzTEZZ/)
+
